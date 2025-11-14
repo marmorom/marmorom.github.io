@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>MARMO ROM SERVICE SRL | Soluții moderne de retail pentru piatră naturală și decor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marmo Rom Service SRL din Borsa oferă piatră naturală, finisaje decorative și soluții personalizate pentru locuințe și spații comerciale. Consultanță, prelucrare și servicii complete.">
+    <style>
+        :root{
+            --bg-page:#f5eee5;
+            --bg-secondary:#fdf7ef;
+            --bg-card:#fff7ec;
+            --bg-dark:#3b2c25;
+            --accent:#d9a15f;
+            --accent-soft:#f0c894;
+            --accent-dark:#b57b3b;
+            --text-main:#2b211b;
+            --text-soft:#7b6658;
+            --radius-xl:28px;
+            --radius-lg:20px;
+            --shadow-soft:0 18px 45px rgba(27,17,10,0.25);
+            --transition-fast:0.25s ease;
+            --transition-med:0.35s ease;
+        }
+        *{
+            box-sizing:border-box;
+            margin:0;
+            padding:0;
+        }
+        html{
+            scroll-behavior:smooth;
+        }
+        body{
+            font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",system-ui,sans-serif;
+            background:radial-gradient(circle at top,#f8eee4 0,#f2e7dd 36%,#e7dbc8 100%);
+            color:var(--text-main);
+            line-height:1.6;
+            -webkit-font-smoothing:antialiased;
+        }
+        .page-shell{
+            max-width:1180px;
+            margin:32px auto 48px auto;
+            padding:18px 18px 40px 18px;
+            background:rgba(247,237,227,0.96);
+            border-radius:40px;
+            box-shadow:0 32px 80px rgba(0,0,0,0.18);
+        }
+        header{
+            position:sticky;
+            top:0;
+            z-index:40;
+            padding:10px 10px 16px 10px;
+            background:linear-gradient(to bottom,rgba(247,237,227,0.97),rgba(247,237,227,0.9),rgba(247,237,227,0));
+            backdrop-filter:blur(18px);
+        }
+        .nav-bar{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:18px;
+            padding:10px 18px;
+            border-radius:999px;
+            background:rgba(255,247,237,0.98);
+            box-shadow:0 14px 32px rgba(0,0,0,0.12);
+        }
+        .brand{
+            display:flex;
+            align-items:center;
+            gap:10px;
+        }
+        .brand-mark{
+            width:34px;
+            height:34px;
+            border-radius:18px;
+            background:radial-gradient(circle at 20% 20%,#ffe7c4 0,#f0b67c 40%,#b27441 100%);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-weight:700;
+            font-size:18px;
+            color:#fffaf5;
+        }
+        .brand-text-title{
+            font-weight:650;
+            font-size:17px;
+            letter-spacing:0.02em;
+        }
+        .brand-text-sub{
+            font-size:11px;
+            color:var(--text-soft);
+        }
+        .nav-links{
+            display:flex;
+            align-items:center;
+            gap:16px;
+            font-size:14px;
+        }
+        .nav-links a{
+            text-decoration:none;
+            color:var(--text-soft);
+            padding:8px 12px;
+            border-radius:999px;
+            transition:color var(--transition-fast),background-color var(--transition-fast),transform var(--transition-fast);
+        }
+        .nav-links a:hover{
+            color:var(--text-main);
+            background:rgba(217,161,95,0.12);
+            transform:translateY(-1px);
+        }
+        .nav-cta{
+            display:flex;
+            align-items:center;
+            gap:10px;
+        }
+        .btn{
+            display:inline-flex;
+            align-items:center;
+            justify-content:center;
+            border-radius:999px;
+            padding:10px 20px;
+            font-size:14px;
+            font-weight:600;
+            border:none;
+            cursor:pointer;
+            text-decoration:none;
+            transition:transform var(--transition-fast),box-shadow var(--transition-fast),background-color var(--transition-fast),color var(--transition-fast);
+        }
+        .btn-primary{
+            background:linear-gradient(135deg,#e3b575,#c58a47);
+            color:#fff9f0;
+            box-shadow:0 14px 30px rgba(168,109,44,0.6);
+        }
+        .btn-primary:hover{
+            transform:translateY(-2px);
+            box-shadow:0 18px 42px rgba(168,109,44,0.7);
+            background:linear-gradient(135deg,#eac285,#c58a47);
+        }
+        .btn-ghost{
+            background:rgba(235,219,204,0.7);
+            color:var(--text-main);
+        }
+        .btn-ghost:hover{
+            background:rgba(235,219,204,1);
+            transform:translateY(-1px);
+        }
+        main{
+            padding:14px 6px 0 6px;
+        }
+        .hero{
+            margin-top:12px;
+            border-radius:34px;
+            overflow:hidden;
+            background:
+                linear-gradient(120deg,rgba(18,11,6,0.85),rgba(31,21,15,0.1)),
+                url("https://images.unsplash.com/photo-1523755231516-e43fd2e8dca5?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+            min-height:320px;
+            display:grid;
+            grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);
+        }
+        .hero-content{
+            padding:46px 46px 40px 46px;
+            display:flex;
+            flex-direction:column;
+            justify-content:space-between;
+            gap:36px;
+            color:#fff7ec;
+        }
+        .hero-eyebrow{
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            opacity:0.85;
+            display:inline-flex;
+            align-items:center;
+            gap:8px;
+        }
+        .hero-eyebrow-dot{
+            width:6px;
+            height:6px;
+            border-radius:999px;
+            background:#f4c98d;
+        }
+        .hero-title{
+            font-size:36px;
+            line-height:1.12;
+            font-weight:710;
+            max-width:420px;
+        }
+        .hero-subtitle{
+            margin-top:16px;
+            font-size:15px;
+            max-width:410px;
+            color:#f5e5d3;
+        }
+        .hero-cta-row{
+            display:flex;
+            flex-wrap:wrap;
+            align-items:center;
+            gap:12px;
+            margin-top:22px;
+        }
+        .hero-meta{
+            display:flex;
+            flex-wrap:wrap;
+            gap:16px;
+            font-size:12px;
+            color:#f3dac0;
+        }
+        .hero-meta-item{
+            display:flex;
+            flex-direction:column;
+        }
+        .hero-meta-label{
+            text-transform:uppercase;
+            letter-spacing:0.12em;
+            opacity:0.82;
+            font-size:11px;
+        }
+        .hero-meta-value{
+            font-weight:600;
+            margin-top:4px;
+        }
+        .hero-side{
+            padding:32px 36px 32px 12px;
+            display:flex;
+            align-items:flex-end;
+            justify-content:flex-end;
+        }
+        .hero-card{
+            width:100%;
+            max-width:340px;
+            border-radius:24px;
+            padding:20px 20px 18px 20px;
+            backdrop-filter:blur(16px);
+            background:linear-gradient(150deg,rgba(22,12,7,0.95),rgba(65,42,29,0.94));
+            color:#fbeee0;
+            box-shadow:0 20px 52px rgba(0,0,0,0.6);
+        }
+        .hero-card-title{
+            font-size:15px;
+            font-weight:600;
+            margin-bottom:6px;
+        }
+        .hero-card-divider{
+            height:1px;
+            background:linear-gradient(to right,rgba(244,203,153,0.2),rgba(244,203,153,0.8),rgba(244,203,153,0.1));
+            margin:12px 0 14px 0;
+        }
+        .hero-card-row{
+            display:flex;
+            justify-content:space-between;
+            gap:12px;
+            font-size:12px;
+        }
+        .hero-chip{
+            display:inline-flex;
+            align-items:center;
+            gap:6px;
+            font-size:11px;
+            background:rgba(244,201,141,0.1);
+            padding:6px 9px;
+            border-radius:999px;
+        }
+        .hero-chip-dot{
+            width:7px;
+            height:7px;
+            border-radius:999px;
+            background:#f4c98d;
+        }
+        .section{
+            margin-top:40px;
+        }
+        .section-header{
+            margin-bottom:18px;
+        }
+        .section-kicker{
+            font-size:13px;
+            letter-spacing:0.16em;
+            text-transform:uppercase;
+            color:var(--accent-dark);
+            display:flex;
+            align-items:center;
+            gap:8px;
+        }
+        .section-kicker-line{
+            flex:1;
+            height:1px;
+            background:linear-gradient(to right,rgba(179,125,63,0.7),rgba(179,125,63,0));
+        }
+        .section-title{
+            font-size:26px;
+            margin-top:8px;
+            font-weight:680;
+        }
+        .section-description{
+            font-size:14px;
+            color:var(--text-soft);
+            margin-top:6px;
+            max-width:620px;
+        }
+        .split-grid{
+            display:grid;
+            grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);
+            gap:20px;
+        }
+        .card{
+            border-radius:var(--radius-lg);
+            background:var(--bg-card);
+            padding:20px 22px;
+            box-shadow:0 16px 34px rgba(0,0,0,0.12);
+        }
+        .card-soft{
+            background:linear-gradient(145deg,#fdf3e4,#f7e3cd);
+        }
+        .card-dark{
+            background:radial-gradient(circle at top left,#60412d,#2b1f19);
+            color:#fcefe0;
+        }
+        .card-badge{
+            display:inline-flex;
+            align-items:center;
+            gap:7px;
+            padding:6px 10px;
+            border-radius:999px;
+            font-size:11px;
+            background:rgba(226,194,148,0.25);
+            color:var(--text-soft);
+            margin-bottom:8px;
+        }
+        .card-badge-icon{
+            width:18px;
+            height:18px;
+            border-radius:999px;
+            background:radial-gradient(circle at 20% 20%,#fbe2b6,#e4b274,#c5833f);
+        }
+        .card-title{
+            font-size:18px;
+            font-weight:620;
+            margin-bottom:6px;
+        }
+        .card-text{
+            font-size:14px;
+            color:var(--text-soft);
+        }
+        .card-text-light{
+            color:#f4e0cb;
+        }
+        .pill-row{
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+            margin-top:12px;
+            font-size:12px;
+        }
+        .pill{
+            padding:6px 11px;
+            border-radius:999px;
+            background:rgba(235,214,192,0.85);
+            color:var(--text-main);
+        }
+        .pill-soft{
+            background:rgba(0,0,0,0.08);
+            color:#f7e4d1;
+        }
+        .about-grid{
+            display:grid;
+            grid-template-columns:minmax(0,1.2fr) minmax(0,0.8fr);
+            gap:20px;
+        }
+        .about-stats{
+            display:grid;
+            grid-template-columns:repeat(2,minmax(0,1fr));
+            gap:10px;
+            margin-top:12px;
+        }
+        .stat-card{
+            border-radius:18px;
+            background:rgba(255,250,242,0.9);
+            padding:14px 16px;
+        }
+        .stat-label{
+            font-size:11px;
+            text-transform:uppercase;
+            letter-spacing:0.14em;
+            color:var(--text-soft);
+        }
+        .stat-value{
+            font-size:20px;
+            font-weight:670;
+            margin-top:8px;
+        }
+        .stat-note{
+            font-size:11px;
+            color:var(--text-soft);
+            margin-top:4px;
+        }
+        .tag-list{
+            display:flex;
+            flex-wrap:wrap;
+            gap:8px;
+            margin-top:14px;
+        }
+        .tag{
+            font-size:11px;
+            padding:6px 10px;
+            border-radius:999px;
+            background:rgba(231,205,170,0.45);
+        }
+        .services-grid{
+            display:grid;
+            grid-template-columns:repeat(3,minmax(0,1fr));
+            gap:18px;
+        }
+        .service-card{
+            border-radius:20px;
+            padding:18px 18px 22px 18px;
+            background:var(--bg-secondary);
+            box-shadow:0 14px 32px rgba(0,0,0,0.1);
+            display:flex;
+            flex-direction:column;
+            justify-content:space-between;
+        }
+        .service-icon{
+            width:26px;
+            height:26px;
+            border-radius:12px;
+            background:radial-gradient(circle at 20% 20%,#ffe0b8,#e6af6b,#b47233);
+            margin-bottom:10px;
+        }
+        .service-title{
+            font-size:15px;
+            font-weight:620;
+            margin-bottom:6px;
+        }
+        .service-text{
+            font-size:13px;
+            color:var(--text-soft);
+        }
+        .service-footer{
+            margin-top:12px;
+            font-size:11px;
+            color:var(--accent-dark);
+            text-transform:uppercase;
+            letter-spacing:0.14em;
+        }
+        .advantages-grid{
+            display:grid;
+            grid-template-columns:repeat(3,minmax(0,1fr));
+            gap:16px;
+        }
+        .adv-card{
+            border-radius:20px;
+            padding:18px 20px 20px 20px;
+            box-shadow:0 14px 30px rgba(0,0,0,0.12);
+            background:var(--bg-card);
+        }
+        .adv-label{
+            font-size:11px;
+            text-transform:uppercase;
+            letter-spacing:0.14em;
+            color:var(--text-soft);
+        }
+        .adv-title{
+            font-size:15px;
+            font-weight:610;
+            margin-top:6px;
+        }
+        .adv-text{
+            font-size:13px;
+            margin-top:6px;
+            color:var(--text-soft);
+        }
+        .process-grid{
+            display:grid;
+            grid-template-columns:repeat(3,minmax(0,1fr));
+            gap:14px;
+            margin-top:10px;
+        }
+        .step-card{
+            position:relative;
+            border-radius:18px;
+            padding:18px 18px 20px 18px;
+            background:var(--bg-secondary);
+            box-shadow:0 12px 26px rgba(0,0,0,0.1);
+            overflow:hidden;
+        }
+        .step-index{
+            position:absolute;
+            top:10px;
+            right:14px;
+            font-size:26px;
+            font-weight:700;
+            color:rgba(143,114,82,0.18);
+        }
+        .step-title{
+            font-size:14px;
+            font-weight:620;
+            margin-bottom:6px;
+        }
+        .step-text{
+            font-size:13px;
+            color:var(--text-soft);
+        }
+        .step-arrow{
+            position:absolute;
+            right:-12px;
+            top:50%;
+            width:38px;
+            height:2px;
+            background:linear-gradient(to right,rgba(181,123,63,0.2),rgba(181,123,63,0.9));
+            transform:translateY(-50%);
+        }
+        .step-arrow::after{
+            content:"";
+            position:absolute;
+            right:-3px;
+            top:-4px;
+            border-width:5px 0 5px 7px;
+            border-style:solid;
+            border-color:transparent transparent transparent rgba(181,123,63,0.9);
+        }
+        .process-grid .step-card:last-child .step-arrow{
+            display:none;
+        }
+        .highlight-band{
+            margin-top:34px;
+            border-radius:var(--radius-xl);
+            padding:22px 22px;
+            background:linear-gradient(120deg,#3a2820,#1f1511);
+            color:#f8e9d8;
+            display:grid;
+            grid-template-columns:1.4fr 1fr;
+            gap:20px;
+            align-items:center;
+            box-shadow:0 16px 40px rgba(0,0,0,0.48);
+        }
+        .highlight-title{
+            font-size:18px;
+            font-weight:640;
+            margin-bottom:6px;
+        }
+        .highlight-text{
+            font-size:14px;
+            color:#f5dcc4;
+        }
+        .highlight-pills{
+            margin-top:10px;
+            display:flex;
+            flex-wrap:wrap;
+            gap:8px;
+            font-size:11px;
+        }
+        .highlight-pill{
+            padding:6px 10px;
+            border-radius:999px;
+            background:rgba(245,209,162,0.12);
+            border:1px solid rgba(245,209,162,0.45);
+        }
+        .contact-section{
+            margin-top:46px;
+            border-radius:var(--radius-xl);
+            padding:24px 22px 26px 22px;
+            background:var(--bg-secondary);
+            box-shadow:var(--shadow-soft);
+            display:grid;
+            grid-template-columns:1.1fr 0.9fr;
+            gap:22px;
+        }
+        .contact-intro-title{
+            font-size:20px;
+            font-weight:640;
+            margin-bottom:6px;
+        }
+        .contact-intro-text{
+            font-size:14px;
+            color:var(--text-soft);
+        }
+        .contact-intro-points{
+            margin-top:14px;
+            display:grid;
+            gap:8px;
+            font-size:13px;
+        }
+        .contact-intro-point{
+            display:flex;
+            gap:8px;
+        }
+        .contact-intro-bullet{
+            width:8px;
+            height:8px;
+            border-radius:999px;
+            background:linear-gradient(135deg,#e3b575,#c58a47);
+            margin-top:6px;
+        }
+        .contact-side-card{
+            border-radius:20px;
+            padding:16px 18px 18px 18px;
+            background:var(--bg-card);
+            box-shadow:0 14px 32px rgba(0,0,0,0.15);
+        }
+        .contact-side-label{
+            font-size:11px;
+            text-transform:uppercase;
+            letter-spacing:0.16em;
+            color:var(--text-soft);
+        }
+        .contact-side-row{
+            margin-top:10px;
+            font-size:13px;
+        }
+        .contact-side-row strong{
+            font-weight:620;
+        }
+        .contact-buttons{
+            margin-top:14px;
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+        }
+        .contact-chip{
+            margin-top:10px;
+            font-size:11px;
+            padding:6px 9px;
+            border-radius:999px;
+            background:rgba(221,194,158,0.4);
+            display:inline-block;
+        }
+        .footer-contact{
+            margin-top:26px;
+            font-size:12px;
+            color:var(--text-soft);
+        }
+        .footer-contact span{
+            display:block;
+        }
+        .footer-contact a{
+            color:var(--accent-dark);
+            text-decoration:none;
+        }
+        .footer-contact a:hover{
+            text-decoration:underline;
+        }
+        .modal-overlay{
+            position:fixed;
+            inset:0;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            background:rgba(12,7,4,0.58);
+            opacity:0;
+            pointer-events:none;
+            transition:opacity var(--transition-med);
+            padding:18px;
+            z-index:80;
+        }
+        .modal-overlay.visible{
+            opacity:1;
+            pointer-events:auto;
+        }
+        .modal{
+            width:100%;
+            max-width:480px;
+            border-radius:24px;
+            background:var(--bg-card);
+            box-shadow:0 28px 70px rgba(0,0,0,0.55);
+            padding:22px 22px 20px 22px;
+            transform:translateY(18px);
+            transition:transform var(--transition-med);
+        }
+        .modal-overlay.visible .modal{
+            transform:translateY(0);
+        }
+        .modal-header{
+            display:flex;
+            align-items:flex-start;
+            justify-content:space-between;
+            gap:16px;
+            margin-bottom:10px;
+        }
+        .modal-title{
+            font-size:18px;
+            font-weight:640;
+        }
+        .modal-sub{
+            font-size:13px;
+            color:var(--text-soft);
+            margin-top:2px;
+        }
+        .modal-close{
+            border:none;
+            background:rgba(231,205,170,0.5);
+            width:28px;
+            height:28px;
+            border-radius:999px;
+            font-size:16px;
+            cursor:pointer;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            transition:background-color var(--transition-fast),transform var(--transition-fast);
+        }
+        .modal-close:hover{
+            background:rgba(231,205,170,0.9);
+            transform:translateY(-1px);
+        }
+        .form-grid{
+            display:grid;
+            grid-template-columns:1fr;
+            gap:12px;
+            margin-top:6px;
+        }
+        .form-field{
+            display:flex;
+            flex-direction:column;
+            gap:4px;
+            font-size:13px;
+        }
+        .form-label{
+            font-weight:520;
+        }
+        .form-control{
+            border-radius:14px;
+            border:1px solid rgba(174,139,99,0.35);
+            padding:9px 11px;
+            font-size:13px;
+            background:rgba(255,252,247,0.96);
+            outline:none;
+            transition:border-color var(--transition-fast),box-shadow var(--transition-fast),background-color var(--transition-fast);
+        }
+        .form-control:focus{
+            border-color:var(--accent-dark);
+            box-shadow:0 0 0 1px rgba(181,123,63,0.5);
+            background:#fffdf8;
+        }
+        textarea.form-control{
+            min-height:90px;
+            resize:vertical;
+        }
+        .form-footer{
+            margin-top:12px;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:10px;
+            flex-wrap:wrap;
+            font-size:11px;
+            color:var(--text-soft);
+        }
+        .modal-tagline{
+            font-size:11px;
+            color:var(--text-soft);
+            margin-top:4px;
+        }
+        .success-modal{
+            max-width:360px;
+            text-align:center;
+            padding-top:24px;
+            padding-bottom:24px;
+        }
+        .success-icon{
+            width:44px;
+            height:44px;
+            border-radius:999px;
+            margin:0 auto 12px auto;
+            background:radial-gradient(circle at 20% 20%,#ffe3b6,#e1b06f,#c17d35);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:24px;
+            color:#fffdf4;
+        }
+        .success-title{
+            font-size:18px;
+            font-weight:640;
+            margin-bottom:6px;
+        }
+        .success-text{
+            font-size:13px;
+            color:var(--text-soft);
+        }
+        .success-timer{
+            font-size:11px;
+            margin-top:8px;
+            color:var(--accent-dark);
+        }
+        @media (max-width:960px){
+            .hero{
+                grid-template-columns:1fr;
+            }
+            .hero-side{
+                padding:0 24px 26px 24px;
+                justify-content:flex-start;
+            }
+            .about-grid,
+            .split-grid,
+            .contact-section{
+                grid-template-columns:1fr;
+            }
+            .highlight-band{
+                grid-template-columns:1fr;
+            }
+        }
+        @media (max-width:820px){
+            .services-grid{
+                grid-template-columns:1fr 1fr;
+            }
+            .advantages-grid{
+                grid-template-columns:1fr 1fr;
+            }
+            .process-grid{
+                grid-template-columns:1fr 1fr;
+            }
+            header{
+                top:-4px;
+            }
+            .nav-links{
+                display:none;
+            }
+        }
+        @media (max-width:640px){
+            .page-shell{
+                margin:12px 10px 24px 10px;
+                padding:14px 12px 26px 12px;
+                border-radius:26px;
+            }
+            .hero{
+                border-radius:26px;
+            }
+            .hero-content{
+                padding:32px 22px 26px 22px;
+            }
+            .hero-title{
+                font-size:28px;
+            }
+            .hero-subtitle{
+                font-size:14px;
+            }
+            .services-grid,
+            .advantages-grid,
+            .process-grid{
+                grid-template-columns:1fr;
+            }
+            .contact-section{
+                padding:18px 16px 20px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-shell">
+        <header>
+            <div class="nav-bar">
+                <div class="brand">
+                    <div class="brand-mark">M</div>
+                    <div>
+                        <div class="brand-text-title">Marmo Rom Service</div>
+                        <div class="brand-text-sub">Retail de piatră naturală și decor</div>
+                    </div>
+                </div>
+                <nav class="nav-links">
+                    <a href="#hero">Acasă</a>
+                    <a href="#despre-noi">Povestea noastră</a>
+                    <a href="#servicii">Soluții</a>
+                    <a href="#avantaje">De ce noi</a>
+                    <a href="#proces">Procesul nostru</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="nav-cta">
+                    
+                    <button class="btn btn-primary" data-open-contact>Solicită o ofertă</button>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section id="hero" class="hero">
+                <div class="hero-content">
+                    <div>
+                        <div class="hero-eyebrow">
+                            <span class="hero-eyebrow-dot"></span>
+                            <span>Retail atent curatat pentru spații contemporane</span>
+                        </div>
+                        <h1 class="hero-title">Adăugăm profunzime spațiilor cu piatră naturală și detalii curate</h1>
+                        <p class="hero-subtitle">La MARMO ROM SERVICE SRL transformăm materiale autentice în colecții de produse pentru locuințe, showroom-uri și spații HoReCa, curate ca o galerie și gândite pentru utilizare zilnică.</p>
+                        <div class="hero-cta-row">
+                           
+                            <a href="#despre-noi" class="btn btn-ghost">Află cine suntem</a>
+                        </div>
+                    </div>
+                    <div class="hero-meta">
+                        <div class="hero-meta-item">
+                            <span class="hero-meta-label">Portofoliu în România</span>
+                            <span class="hero-meta-value">peste 180 de proiecte</span>
+                        </div>
+                        <div class="hero-meta-item">
+                            <span class="hero-meta-label">Tipuri de produse</span>
+                            <span class="hero-meta-value">piatră, decor, accesorii</span>
+                        </div>
+                        <div class="hero-meta-item">
+                            <span class="hero-meta-label">Adresă showroom</span>
+                            <span class="hero-meta-value">STR. MOLDOVEI NR.96D, BORSA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-side">
+                    <div class="hero-card">
+                        <div class="hero-card-title">Retail curat, fără compromisuri</div>
+                        <p class="hero-card-text">Selectăm fiecare placă de piatră, obiect decorativ și accesoriu tehnic astfel încât să poți construi interioare coerente, calde și ușor de întreținut, indiferent de dimensiunea proiectului.</p>
+                        <div class="hero-card-divider"></div>
+                        <div class="hero-card-row">
+                            <div>
+                                <div class="hero-meta-label">Timp mediu de livrare</div>
+                                <div class="hero-meta-value">5–10 zile lucrătoare</div>
+                            </div>
+                            <div>
+                                <div class="hero-meta-label">Servicii suplimentare</div>
+                                <div class="hero-meta-value">măsurători, tăiere, finisaj</div>
+                            </div>
+                        </div>
+                        <div class="hero-card-divider"></div>
+                        <div class="hero-chip">
+                            <div class="hero-chip-dot"></div>
+                            <span>Consultanță gratuită pentru primele schițe de proiect</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="despre-noi" class="section">
+                <div class="section-header">
+                    <div class="section-kicker">
+                        <span>Din Borsa pentru proiecte din toată țara</span>
+                        <span class="section-kicker-line"></span>
+                    </div>
+                    <h2 class="section-title">Despre Marmo Rom Service</h2>
+                    <p class="section-description">Suntem un retailer specializat în piatră naturală, elemente decorative și soluții complete pentru spații rezidențiale și comerciale. La STR. MOLDOVEI NR.96D, transformăm depozitul clasic într-un spațiu curat, în care poți atinge, compara și potrivi materialele direct pe planul tău.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="card card-soft">
+                        <div class="card-title">De la plăci brute la spații finisate</div>
+                        <p class="card-text">În spatele fiecărui produs expus stă o selecție riguroasă făcută împreună cu furnizori de încredere. Verificăm textura, grosimea și comportamentul la uzură pentru a ne asigura că piatra sau accesoriile își păstrează aspectul și după ani de utilizare. Ne dorim ca procesul de alegere să fie clar: vezi exact ce cumperi, unde se potrivește și ce implică montajul.</p>
+                        <p class="card-text" style="margin-top:8px;">Lucrăm atât cu proprietari de case, cât și cu arhitecți, dezvoltatori și antreprenori HoReCa. Pentru fiecare segment am creat trasee de cumpărare diferite, cu mostre, serii dedicate și oferte transparente. Astfel, nu irosim timp pe explicații repetate și ajungem mai repede la soluția potrivită proiectului tău.</p>
+                        <div class="tag-list">
+                            <span class="tag">Showroom fizic la Borsa</span>
+                            <span class="tag">Consultanță tehnică în limba română</span>
+                            <span class="tag">Colaborări directe cu arhitecți</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="card">
+                            <div class="card-badge">
+                                <div class="card-badge-icon"></div>
+                                <span>Date pe care te poți baza</span>
+                            </div>
+                            <p class="card-text">Marfa trece printr-un control vizual și dimetric la recepție, pentru a minimiza pierderile pe șantier. Îți oferim fișe tehnice, recomandări de montaj și sugestii de întreținere pentru fiecare tip de piatră, astfel încât să poți integra materialele în proiectele tale fără surprize.</p>
+                            <div class="about-stats">
+                                <div class="stat-card">
+                                    <div class="stat-label">Suprafață depozit</div>
+                                    <div class="stat-value">1.200 m²</div>
+                                    <div class="stat-note">organizați pe trasee logice de vizitare</div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-label">Tipuri de colecții</div>
+                                    <div class="stat-value">7 game</div>
+                                    <div class="stat-note">de la rustic la contemporan minimalist</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card" style="margin-top:14px;">
+                            <div class="card-title">Retail gândit pentru proiecte, nu doar pentru raft</div>
+                            <p class="card-text">Ne interesează nu doar ce cumperi astăzi, ci și cum va arăta proiectul tău peste câțiva ani. De aceea urmărim loturile, menținem stocuri tampon pentru serii populare și oferim soluții alternative compatibile, în cazul în care un produs se epuizează în timp.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="servicii" class="section">
+                <div class="section-header">
+                    <div class="section-kicker">
+                        <span>Cum transformăm ideile în spații tangibile</span>
+                        <span class="section-kicker-line"></span>
+                    </div>
+                    <h2 class="section-title">Soluțiile noastre de retail și servicii</h2>
+                    <p class="section-description">Nu vindem doar materiale, ci gestionăm întregul parcurs de la prima discuție până la livrarea la locație. Fiecare serviciu este creat pentru a reduce stresul cumpărăturilor de materiale de construcții și decor, mai ales când lucrezi cu termene strânse.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Showroom ghidat și selecție de piatră naturală</h3>
+                        <p class="service-text">Îți propunem un tur ghidat al showroom-ului, în care grupezi plăcile, mostrele și accesoriile direct pe planurile tale. Explicăm diferențele între tipuri de piatră, tratamentele de suprafață și comportamentul lor în bucătării, băi, holuri sau spații comerciale cu trafic intens.</p>
+                        <p class="service-text" style="margin-top:6px;">Pleci cu fotografii, cotații și mostre etichetate clar, astfel încât să poți lua o decizie și după vizită, fără să amesteci referințele.</p>
+                        <div class="service-footer">experiență de retail construită pentru claritate</div>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Tăiere, calibrare și prelucrare la comandă</h3>
+                        <p class="service-text">Atelierul nostru lucrează pe baza măsurătorilor reale și a planurilor primite de la arhitecți sau montatori. Tăiem, șlefuim, calibrăm și marcăm piesele astfel încât echipa de montaj să le poată poziționa intuitiv la fața locului.</p>
+                        <p class="service-text" style="margin-top:6px;">Diminuăm astfel pierderile și timpul petrecut în șantier, iar tu ai control asupra bugetului și al aspectului final al proiectului.</p>
+                        <div class="service-footer">atelier conectat cu nevoile tale tehnice</div>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon"></div>
+                        <h3 class="service-title">Logistică, livrare și produse de întreținere</h3>
+                        <p class="service-text">Organizăm livrările astfel încât materialele să ajungă etapizat, sincronizat cu evoluția lucrărilor. Ambalăm și etichetăm paletii în funcție de camere și zone, pentru a simplifica descărcarea și depozitarea temporară.</p>
+                        <p class="service-text" style="margin-top:6px;">În plus, te ajutăm să alegi adezivii, chituri de rost, soluțiile de curățare și de protecție potrivite, pentru ca suprafețele să își păstreze finisajul cât mai mult timp.</p>
+                        <div class="service-footer">un singur partener pentru întreg proiectul</div>
+                    </article>
+                </div>
+            </section>
+            <section id="avantaje" class="section">
+                <div class="section-header">
+                    <div class="section-kicker">
+                        <span>Mai mult decât un simplu depozit de materiale</span>
+                        <span class="section-kicker-line"></span>
+                    </div>
+                    <h2 class="section-title">De ce clienții revin la Marmo Rom Service</h2>
+                    <p class="section-description">Ne-am construit reputația prin proiecte livrate la timp, transparență totală și disponibilitatea de a găsi variante atunci când ceva nu merge conform planului. Experiența de retail este completată de o abordare de parteneriat, atât pentru clienții finali, cât și pentru profesioniști.</p>
+                </div>
+                <div class="advantages-grid">
+                    <article class="adv-card">
+                        <div class="adv-label">claritate în fiecare etapă</div>
+                        <h3 class="adv-title">O călătorie de cumpărare structurată</h3>
+                        <p class="adv-text">De la prima discuție până la livrare, îți prezentăm în scris pașii, termenele și responsabilitățile fiecărei părți. Știi din start ce se întâmplă cu comanda ta, ce opțiuni de rezervă ai și cum putem ajusta mixul de produse fără să pierzi aspectul final dorit.</p>
+                    </article>
+                    <article class="adv-card">
+                        <div class="adv-label">echilibru între estetic și tehnic</div>
+                        <h3 class="adv-title">Soluții care arată bine și funcționează în timp</h3>
+                        <p class="adv-text">Nu recomandăm o piatră doar pentru că este la modă. Ținem cont de trafic, lumină, tipul de utilizare și buget, iar dacă un material nu este potrivit pentru proiectul tău, îți spunem direct și propunem alternative compatibile.</p>
+                    </article>
+                    <article class="adv-card">
+                        <div class="adv-label">parteneriat pe termen lung</div>
+                        <h3 class="adv-title">Suport după achiziție și completări de serie</h3>
+                        <p class="adv-text">Păstrăm date despre loturi și proiecte, astfel încât să putem suplimenta materialele atunci când extinzi un spațiu sau renovezi doar o parte din el. Găsim soluții pentru a integra serii noi în contexte deja amenajate.</p>
+                    </article>
+                </div>
+                <div class="highlight-band">
+                    <div>
+                        <div class="highlight-title">Retail orientat spre proiecte complete, nu doar spre vânzări rapide</div>
+                        <p class="highlight-text">Ne place să fim chemați încă din faza de concept, când ideile sunt în schiță. Astfel putem estima corect cantitățile, timpii de livrare și eventualele riscuri. Pentru proiectele recurente, construim împreună colecții dedicate, pe care le putem reface rapid ori de câte ori ai nevoie.</p>
+                    </div>
+                    <div>
+                        <div class="highlight-pills">
+                            <span class="highlight-pill">suport dedicat pentru arhitecți</span>
+                            <span class="highlight-pill">mostre etichetate pentru clienții tăi</span>
+                            <span class="highlight-pill">consultanță remote pe email</span>
+                            <span class="highlight-pill">actualizare periodică a stocurilor</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="proces" class="section">
+                <div class="section-header">
+                    <div class="section-kicker">
+                        <span>Pași simpli pentru un rezultat coerent</span>
+                        <span class="section-kicker-line"></span>
+                    </div>
+                    <h2 class="section-title">Cum lucrăm cu tine, de la idee la livrare</h2>
+                    <p class="section-description">Procesul nostru este împărțit în trei etape clare, astfel încât să știi mereu în ce punct se află proiectul tău. Comunicăm transparent, păstrăm toate detaliile în scris și revenim cu actualizări ori de câte ori apare o schimbare importantă.</p>
+                </div>
+                <div class="process-grid">
+                    <article class="step-card">
+                        <div class="step-index">1</div>
+                        <h3 class="step-title">Explorăm proiectul și definim mixul de produse</h3>
+                        <p class="step-text">Pornim de la fotografii, schițe sau planuri de arhitectură și discutăm tipul de atmosferă pe care vrei să o creezi. Îți propunem combinații de piatră, decor și accesorii și stabilim bugetul estimativ, fără să te obligăm să iei decizii pe loc.</p>
+                        <div class="step-arrow"></div>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-index">2</div>
+                        <h3 class="step-title">Creăm oferta detaliată și calendarul de livrare</h3>
+                        <p class="step-text">Pe baza selecției finale, pregătim o ofertă structurată pe încăperi și zone, cu cantități, prețuri și termene. Verificăm stocurile, rezervăm materialele și blocăm prețurile pentru o perioadă agreată, astfel încât să poți sincroniza achizițiile cu șantierul.</p>
+                        <div class="step-arrow"></div>
+                    </article>
+                    <article class="step-card">
+                        <div class="step-index">3</div>
+                        <h3 class="step-title">Prelucrăm, ambalăm și livrăm la locație</h3>
+                        <p class="step-text">Atelierul pregătește piesele, iar echipa logistică stabilește transportul. Primești documente de însoțire, schițe de montaj și recomandări de întreținere. Rămânem disponibili pe email pentru clarificări și completări de material, dacă apar modificări pe parcurs.</p>
+                    </article>
+                </div>
+            </section>
+            <section id="contact" class="section">
+                <div class="section-header">
+                    <div class="section-kicker">
+                        <span>Spune-ne ce spațiu vrei să transformi</span>
+                        <span class="section-kicker-line"></span>
+                    </div>
+                    <h2 class="section-title">Vorbește cu noi despre următorul tău proiect</h2>
+                    <p class="section-description">Indiferent dacă este vorba despre un living, o terasă, un hotel sau un mic spațiu comercial, un mesaj scurt este suficient pentru a începe. Răspundem punctual, de regulă în aceeași zi lucrătoare, cu întrebările potrivite și sugestii de materiale pe care le poți verifica în showroom.</p>
+                </div>
+                <div class="contact-section">
+                    <div>
+                        <div class="contact-intro-title">Câteva idei de mesaje pe care le poți trimite</div>
+                        <p class="contact-intro-text">Dacă nu știi exact ce să scrii, ne poți lăsa oricare dintre mesajele de mai jos, adaptate la proiectul tău. Important este să înțelegem tipul de spațiu și momentul în care ai nevoie de materiale.</p>
+                        <div class="contact-intro-points">
+                            <div class="contact-intro-point">
+                                <div class="contact-intro-bullet"></div>
+                                <p>„Amenajez o bucătărie deschisă și caut o piatră naturală rezistentă pentru blat și backsplash. Mă puteți ajuta cu câteva variante de materiale și mostre?”</p>
+                            </div>
+                            <div class="contact-intro-point">
+                                <div class="contact-intro-bullet"></div>
+                                <p>„Lucrez la un mic hotel și am nevoie de o propunere de piatră pentru recepție și lobby, cu livrare în două etape. Ce colecții aveți disponibile și în ce termen?”</p>
+                            </div>
+                            <div class="contact-intro-point">
+                                <div class="contact-intro-bullet"></div>
+                                <p>„Renovez doar parțial un spațiu unde există deja piatră naturală. Putem găsi împreună materiale compatibile ca nuanță și textură cu ce am montat acum câțiva ani?”</p>
+                            </div>
+                        </div>
+                       
+                        <div class="contact-chip">Formularul se trimite în siguranță, folosind doar adresa ta de email.</div>
+                    </div>
+                    <aside class="contact-side-card">
+                        <div class="contact-side-label">unde ne găsești</div>
+                        <div class="contact-side-row">
+                            <strong>Adresă showroom și depozit</strong><br>
+                            STR. MOLDOVEI NR.96D<br>
+                            417431 Borsa, România
+                        </div>
+                        <div class="contact-side-row">
+                            <strong>Email dedicat proiectelor</strong><br>
+                            <a href="mailto:info@marmoromservice.pro">info@marmoromservice.pro</a>
+                        </div>
+                        <div class="contact-buttons">
+                           
+                            <button class="btn btn-primary" data-open-contact>Planifică o vizită</button>
+                        </div>
+                        <div class="footer-contact">
+                            <span>Ne bucurăm să vedem planurile tale de aproape și să găsim împreună materialele potrivite.</span>
+                            <span style="margin-top:6px;">Poți reveni oricând la această pagină pentru a trimite un nou mesaj sau pentru a actualiza detaliile proiectului.</span>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+    </div>
+    <div class="modal-overlay" id="contactModal">
+        <div class="modal">
+            <div class="modal-header">
+                <div>
+                    <div class="modal-title">Trimite-ne câteva detalii despre proiect</div>
+                    <p class="modal-sub">Completează câmpurile de mai jos, iar noi îți vom răspunde pe email cu întrebări suplimentare și o propunere de direcție pentru materiale.</p>
+                </div>
+                <button class="modal-close" type="button" data-close-modal>&times;</button>
+            </div>
+            <form id="contactForm">
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label class="form-label" for="nume">Nume complet</label>
+                        <input class="form-control" id="nume" name="nume" type="text" placeholder="Ex: Andrei Popescu" required>
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label" for="email">Adresă de email</label>
+                        <input class="form-control" id="email" name="email" type="email" placeholder="Ex: nume@domeniu.ro" required>
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label" for="tipProiect">Tip proiect</label>
+                        <input class="form-control" id="tipProiect" name="tipProiect" type="text" placeholder="Ex: casă, apartament, hotel, showroom">
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label" for="mesaj">Cum te putem ajuta?</label>
+                        <textarea class="form-control" id="mesaj" name="mesaj" placeholder="Scrie-ne câteva idei: ce spațiu vrei să amenajezi, în ce etapă ești și ce materiale ai în minte."></textarea>
+                    </div>
+                </div>
+                <div class="form-footer">
+                    <div>
+                        <button class="btn btn-primary" type="submit">Trimite mesajul</button>
+                        <div class="modal-tagline">Folosim datele tale doar pentru a răspunde la mesaj, fără newslettere sau comunicări nedorite.</div>
+                    </div>
+                    <div>Primești o confirmare direct în fereastra acestei pagini după ce mesajul a fost trimis.</div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="modal-overlay" id="successModal">
+        <div class="modal success-modal">
+            <div class="success-icon">✓</div>
+            <div class="success-title">Mesajul a fost trimis cu succes</div>
+            <p class="success-text">Îți mulțumim că ai ales să vorbești cu Marmo Rom Service. Verificăm constant emailul și îți vom răspunde cât mai curând cu informațiile de care ai nevoie.</p>
+            <div class="success-timer">Această notificare se va închide automat în câteva secunde.</div>
+            <button class="btn btn-primary" type="button" style="margin-top:12px;" data-close-modal>Închide</button>
+        </div>
+    </div>
+    <script>
+        var contactModal=document.getElementById("contactModal");
+        var successModal=document.getElementById("successModal");
+        var openButtons=document.querySelectorAll("[data-open-contact]");
+        var closeButtons=document.querySelectorAll("[data-close-modal]");
+        function openContactModal(){
+            contactModal.classList.add("visible");
+        }
+        function closeModalElement(element){
+            element.classList.remove("visible");
+        }
+        openButtons.forEach(function(button){
+            button.addEventListener("click",function(){
+                openContactModal();
+            });
+        });
+        closeButtons.forEach(function(button){
+            button.addEventListener("click",function(){
+                var overlay=button.closest(".modal-overlay");
+                if(overlay){
+                    closeModalElement(overlay);
+                }
+            });
+        });
+        contactModal.addEventListener("click",function(event){
+            if(event.target===contactModal){
+                closeModalElement(contactModal);
+            }
+        });
+        successModal.addEventListener("click",function(event){
+            if(event.target===successModal){
+                closeModalElement(successModal);
+            }
+        });
+        var contactForm=document.getElementById("contactForm");
+        contactForm.addEventListener("submit",function(event){
+            event.preventDefault();
+            closeModalElement(contactModal);
+            contactForm.reset();
+            successModal.classList.add("visible");
+            var timeoutId=setTimeout(function(){
+                closeModalElement(successModal);
+            },3600);
+        });
+    </script>
+</body>
+</html>
